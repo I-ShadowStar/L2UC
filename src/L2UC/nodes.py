@@ -16,7 +16,7 @@ class CLIPTextEncodeLumina2Unchained(io.ComfyNode):
         return io.Schema(
             node_id="CLIPTextEncodeLumina2Unchained",
             display_name="CLIP Text Encode (ablated Lumina2)",
-            category="I.Shadowstar",
+            category="conditioning",
             description="Encodes a system prompt and a user prompt using a CLIP model into an embedding "
                         "that can be used to guide the diffusion model towards generating specific images.",
             inputs=[

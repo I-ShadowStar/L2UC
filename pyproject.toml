@@ -7,7 +7,7 @@ name = "L2UC"
 version = "0.0.1"
 description = "A conditioning node for ablated versions of Lumina2"
 authors = [
-  {name = "I.Shadowstar", email = "nobody@nowhere.com"}
+  {name = "I-ShadowStar", email = "cygnus.xray.one@gmail.com"}
 ]
 readme = "README.md"
 license = {text = "GNU General Public License v3"}
@@ -30,17 +30,16 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/nobodynowhere/L2UC"
-BugTracker = "https://github.com/nobodynowhere/L2UC/issues"
-Documentation = "https://github.com/nobodynowhere/L2UC/wiki"
+Repository = "https://github.com/I-ShadowStar/L2UC"
+BugTracker = "https://github.com/I-ShadowStar/L2UC/issues"
+Documentation = "https://github.com/I-ShadowStar/L2UC/wiki"
 
 
 [tool.comfy]
-PublisherId = "nobodynowhere"
+PublisherId = "I-ShadowStar"
 DisplayName = "Lumina2Unchained"
 Icon = ""
-Tags = []
-Repository = "https://github.com/nobodynowhere/L2UC"
+Repository = "https://github.com/I-ShadowStar/L2UC"
 
 includes = []
 
